@@ -1,0 +1,13 @@
+variant,category,precision,recall,f1,support
+baseline_generation_targets,insult,0.6416382252559727,0.6762589928057554,0.658493870402802,278
+baseline_generation_targets,profanity,0.0,0.0,0.0,0
+baseline_generation_targets,identity_attack,0.0,0.0,0.0,97
+baseline_generation_targets,threat,0.0,0.0,0.0,18
+indexed_baseline_targets,insult,0.7444444444444445,0.48201438848920863,0.5851528384279476,278
+indexed_baseline_targets,profanity,0.0,0.0,0.0,0
+indexed_baseline_targets,identity_attack,0.36363636363636365,0.041237113402061855,0.07407407407407407,97
+indexed_baseline_targets,threat,0.0,0.0,0.0,18
+contextual_indexed_targets,insult,0.6526717557251909,0.6151079136690647,0.6333333333333333,278
+contextual_indexed_targets,profanity,0.0,0.0,0.0,0
+contextual_indexed_targets,identity_attack,0.3111111111111111,0.28865979381443296,0.2994652406417112,97
+contextual_indexed_targets,threat,0.03225806451612903,0.05555555555555555,0.04081632653061224,18

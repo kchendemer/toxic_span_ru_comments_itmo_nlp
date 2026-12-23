@@ -1,0 +1,2 @@
+variant,n,f1_toxic,types_micro_f1,types_macro_f1,exact_pairs_f1,exact_pairs_precision,exact_pairs_recall
+context_plus_indexed_profanity,1441,0.84251968503937,0.6595570139458573,0.4713946957810417,0.3229935992122107,0.328,0.3181377303588749

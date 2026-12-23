@@ -1,0 +1,2 @@
+variant,n,f1_toxic,types_micro_f1,types_macro_f1,exact_pairs_f1,exact_pairs_precision,exact_pairs_recall
+bio_word_boundaries,1441,0.8471502590673575,0.6884996191926885,0.5614889850529666,0.21020329881089375,0.17385786802030456,0.26576139670223087

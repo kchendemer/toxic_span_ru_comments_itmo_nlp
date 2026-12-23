@@ -1,0 +1,13 @@
+split,category,gold_pairs,representable_pairs,coverage
+train_pool,insult,2704,2703,0.9996301775147929
+train_pool,profanity,2516,2511,0.9980127186009539
+train_pool,identity_attack,885,884,0.9988700564971752
+train_pool,threat,150,150,1.0
+validation,insult,470,470,1.0
+validation,profanity,374,374,1.0
+validation,identity_attack,169,169,1.0
+validation,threat,18,18,1.0
+validation_gate_positive,insult,414,414,1.0
+validation_gate_positive,profanity,358,358,1.0
+validation_gate_positive,identity_attack,153,153,1.0
+validation_gate_positive,threat,12,12,1.0

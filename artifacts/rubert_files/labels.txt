@@ -1,0 +1,19 @@
+{
+  "base_model": "DeepPavlov/rubert-base-cased",
+  "max_length": 160,
+  "binary_labels": [
+    "normal",
+    "toxic"
+  ],
+  "bio_labels": [
+    "O",
+    "B-TOXIC",
+    "I-TOXIC"
+  ],
+  "fragment_labels": [
+    "insult",
+    "profanity",
+    "identity_attack",
+    "threat"
+  ]
+}

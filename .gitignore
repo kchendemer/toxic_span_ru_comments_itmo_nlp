@@ -6,3 +6,6 @@ __pycache__/
 venv/
 .pytest_cache/
 .env
+
+/artifacts/rubert_files/model.zip
+/artifacts/rubert_files/model/

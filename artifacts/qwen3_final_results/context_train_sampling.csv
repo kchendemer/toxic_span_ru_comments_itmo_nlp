@@ -1,0 +1,4 @@
+group,unique_ids,weighted_examples
+target_positive,2405,3407
+profanity_only_negative,646,646
+neutral_negative,2405,2405

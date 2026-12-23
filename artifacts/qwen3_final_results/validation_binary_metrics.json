@@ -1,0 +1,22 @@
+{
+  "binary_accuracy": 0.9167244968771686,
+  "binary_f1_pos": 0.84251968503937,
+  "binary_f1_macro": 0.8929579557272322,
+  "binary_precision_pos": 0.8699186991869918,
+  "binary_recall_pos": 0.816793893129771,
+  "predicted_positive": 369,
+  "binary_valid_rate": 1.0,
+  "confusion_gold_0_1_by_pred_0_1_invalid": [
+    [
+      1000,
+      48,
+      0
+    ],
+    [
+      72,
+      321,
+      0
+    ]
+  ],
+  "schema_valid_rate": 1.0
+}

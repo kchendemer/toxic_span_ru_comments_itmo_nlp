@@ -1,0 +1,11 @@
+{
+  "selected": "indexed_recovered",
+  "decision_basis": "prior manual validation, micro-F1 exact typed pairs across all four types",
+  "best_reproduced_variant": "indexed_recovered",
+  "validation_exact_pairs_f1": 0.38169777242624925,
+  "binary_adapter": "binary_lora/adapter",
+  "indexed_adapter": "indexed_lora/adapter",
+  "validation_gate_positive": 369,
+  "validation_gold_pairs": 1031,
+  "validation_gold_pairs_blocked_by_gate": 94
+}

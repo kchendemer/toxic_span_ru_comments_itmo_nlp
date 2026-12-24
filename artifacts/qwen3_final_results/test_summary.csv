@@ -1,0 +1,2 @@
+variant,n,accuracy,precision_toxic,recall_toxic,f1_toxic,binary_macro_f1,binary_valid_rate,extraction_calls
+indexed_recovered,1442,0.8571428571428571,0.8624641833810889,0.6557734204793029,0.745049504950495,0.8229101089299682,1.0,349

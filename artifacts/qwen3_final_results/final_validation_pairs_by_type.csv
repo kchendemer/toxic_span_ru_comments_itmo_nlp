@@ -1,0 +1,5 @@
+variant,category,tp,fp,fn,precision,recall,f1,support
+indexed_recovered,insult,53,236,417,0.18339100346020762,0.1127659574468085,0.13965744400527008,470
+indexed_recovered,profanity,264,63,110,0.8073394495412844,0.7058823529411765,0.7532097004279601,374
+indexed_recovered,identity_attack,0,12,169,0.0,0.0,0.0,169
+indexed_recovered,threat,0,2,18,0.0,0.0,0.0,18

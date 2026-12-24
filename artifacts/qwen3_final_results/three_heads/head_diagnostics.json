@@ -1,0 +1,6 @@
+{
+  "token_bio_f1_micro": 0.4896,
+  "gold_fragment_f1_macro": 0.7759194266413443,
+  "gold_fragment_support": 743,
+  "gold_typed_occurrences_beyond_visible_tokens": 132
+}

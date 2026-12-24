@@ -1,0 +1,58 @@
+{
+  "binary_accuracy": 0.9167244968771686,
+  "binary_f1_pos": 0.84251968503937,
+  "binary_f1_macro": 0.8929579557272322,
+  "binary_precision_pos": 0.8699186991869918,
+  "binary_recall_pos": 0.816793893129771,
+  "predicted_positive": 369,
+  "binary_valid_rate": 1.0,
+  "confusion_gold_0_1_by_pred_0_1_invalid": [
+    [
+      1000,
+      48,
+      0
+    ],
+    [
+      72,
+      321,
+      0
+    ]
+  ],
+  "schema_valid_rate": 0.9840388619014573,
+  "nonempty_when_non_toxic": 0,
+  "category_f1_macro": 0.3718277785263123,
+  "category_f1_micro": 0.6272912423625254,
+  "category_by_label": {
+    "insult": {
+      "precision": 0.7658227848101266,
+      "recall": 0.4352517985611511,
+      "f1": 0.555045871559633,
+      "support": 278
+    },
+    "profanity": {
+      "precision": 0.9484536082474226,
+      "recall": 0.8141592920353983,
+      "f1": 0.8761904761904762,
+      "support": 226
+    },
+    "identity_attack": {
+      "precision": 0.3,
+      "recall": 0.030927835051546393,
+      "f1": 0.056074766355140186,
+      "support": 97
+    },
+    "threat": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18
+    }
+  },
+  "span_exact": {
+    "precision": 0.549165120593692,
+    "recall": 0.2870999030067895,
+    "f1": 0.37707006369426754,
+    "support": 1031
+  },
+  "predicted_spans_outside_text": 0
+}

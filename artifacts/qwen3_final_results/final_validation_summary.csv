@@ -1,0 +1,2 @@
+variant,n,f1_toxic,types_macro_f1,types_micro_f1,exact_pairs_f1,exact_pairs_precision,exact_pairs_recall
+indexed_recovered,1441,0.84251968503937,0.39279769878013293,0.6608357628765792,0.38169777242624925,0.5031746031746032,0.30746847720659554
